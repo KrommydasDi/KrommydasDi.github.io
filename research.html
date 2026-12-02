@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Research — Dimitrios Krommydas</title>
+  <meta name="description" content="Research, publications and scientific software by Dimitrios Krommydas.">
+
+  <link rel="canonical" href="https://krommydasdi.github.io/research.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Research — Dimitrios Krommydas">
+  <meta property="og:description" content="Research, publications and scientific software.">
+  <meta property="og:image" content="https://krommydasdi.github.io/Dimitris.jpeg">
+  <meta property="og:url" content="https://krommydasdi.github.io/research.html">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Research — Dimitrios Krommydas">
+  <meta name="twitter:description" content="Research, publications and scientific software.">
+  <meta name="twitter:image" content="https://krommydasdi.github.io/Dimitris.jpeg">
+
+  <link rel="stylesheet" href="style.css">
+<style id="compact-spacing">
+
+    main section {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    main h2 {
+        margin: 0 0 12px;
+    }
+
+    main h3 {
+        margin-top: 12px;
+        margin-bottom: 6px;
+    }
+
+    #selected-research article {
+        margin-bottom: 10px;
+    }
+
+    #selected-research article h3 {
+        margin: 6px 0;
+    }
+
+    .pub-list {
+        margin-top: 8px;
+        margin-bottom: 12px;
+    }
+
+    .pub-list li {
+        margin-bottom: 0.8em;
+    }
+
+    #software p {
+        margin-top: 6px;
+        margin-bottom: 6px;
+    }
+</style>
+
+<style id="research-topic-spacing">
+    #selected-research article {
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #222;
+    }
+
+    #selected-research article:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+        margin-bottom: 0;
+    }
+
+    #selected-research article p {
+        margin: 8px 0;
+    }
+
+    #selected-research article ul {
+        margin-top: 4px;
+        margin-bottom: 8px;
+    }
+
+    #selected-research article li {
+        margin-bottom: 4px;
+    }
+</style>
+
+
+
+
+
+
+<style id="individual-research-floats">
+
+  #selected-research article {
+    display: flow-root;
+  }
+
+  #selected-research .research-float {
+    width: min(35%, var(--figure-width));
+    margin-top: 4px;
+    margin-bottom: 12px;
+  }
+
+  #selected-research .float-left {
+    float: left;
+    margin-right: 18px;
+  }
+
+  #selected-research .float-right {
+    float: right;
+    margin-left: 18px;
+  }
+
+  #selected-research .third-figure {
+    clear: left;
+  }
+
+  #selected-research .research-float figure {
+    margin: 0;
+    width: 100%;
+  }
+
+  #selected-research .research-image-box {
+    height: 185px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #selected-research .research-image-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 185px;
+    object-fit: contain;
+    border-radius: 0;
+  }
+
+  #selected-research figcaption {
+    font-size: 0.75rem;
+    line-height: 1.35;
+    color: #aaa;
+    text-align: center;
+    margin: 5px 0 0;
+  }
+
+  /* Fade all four edges into the black background. */
+
+  #selected-research .fade-edge img {
+    -webkit-mask-image:
+      linear-gradient(to right,
+        transparent, black 9%, black 91%, transparent),
+      linear-gradient(to bottom,
+        transparent, black 9%, black 91%, transparent);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+      linear-gradient(to right,
+        transparent, black 9%, black 91%, transparent),
+      linear-gradient(to bottom,
+        transparent, black 9%, black 91%, transparent);
+
+    mask-composite: intersect;
+  }
+
+  @media (max-width: 650px) {
+    #selected-research .research-float {
+      float: none;
+      width: min(100%, var(--figure-width));
+      margin: 12px auto;
+    }
+  }
+
+</style>
+
+<style id="morphogenesis-layout">
+
+  #morphogenesis .morphogenesis-cells {
+    float: left;
+    width: min(35%, 230px);
+    margin: 4px 18px 12px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #morphogenesis .morphogenesis-cells .research-float {
+    float: none;
+    clear: none;
+    width: min(100%, var(--figure-width));
+    margin: 0;
+  }
+
+  @media (max-width: 650px) {
+    #morphogenesis .morphogenesis-cells {
+      float: none;
+      width: 100%;
+      margin: 12px auto;
+    }
+  }
+
+</style>
+<style id="bacteria-halo-layout">
+
+  #bacteria-phage .bacteria-halos {
+    float: left;
+    width: min(35%, 230px);
+    margin: 4px 18px 12px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #bacteria-phage .bacteria-halos .research-float {
+    float: none;
+    clear: none;
+    width: min(100%, var(--figure-width));
+    margin: 0;
+  }
+
+  @media (max-width: 650px) {
+    #bacteria-phage .bacteria-halos {
+      float: none;
+      width: 100%;
+      margin: 12px auto;
+    }
+  }
+
+</style>
+
+<style id="active-configuration-layout">
+
+  #active-flows .active-configuration-pair {
+    float: left;
+    width: min(48%, 410px);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 12px;
+    margin: 4px 18px 12px 0;
+  }
+
+  #active-flows .active-configuration-pair .research-float {
+    float: none;
+    clear: none;
+    width: 100%;
+    margin: 0;
+  }
+
+  @media (max-width: 650px) {
+    #active-flows .active-configuration-pair {
+      float: none;
+      width: 100%;
+      margin: 12px auto;
+    }
+  }
+
+</style>
+
+<style id="research-navigation-fix">
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #000;
+  }
+
+  main {
+    isolation: isolate;
+  }
+</style>
+<style id="research-reference-navigation">
+  #publications li[id] { scroll-margin-top: 85px; }
+</style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <div class="header-flex">
+        <div>
+          <h1>Research</h1>
+          <p class="subtitle">Dimitrios Krommydas</p>
+        </div>
+        <div class="header-right">
+          <div class="header-photo">
+            <img src="Dimitris.jpeg" alt="Dimitrios Krommydas">
+          </div>
+          <div class="profile-links">
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=ZZch5xQAAAAJ"
+               target="_blank" rel="noopener" title="Google Scholar">
+              <img src="icons/google-scholar.ico" alt="Google Scholar">
+            </a>
+            <a href="https://www.researchgate.net/profile/Dimitrios-Krommydas-2"
+               target="_blank" rel="noopener" title="ResearchGate">
+              <img src="icons/researchgate.ico" alt="ResearchGate">
+            </a>
+            <a href="https://marchetti.physics.ucsb.edu/"
+               target="_blank" rel="noopener" title="Marchetti Group, UCSB"
+               class="ucsb-link">UCSB</a>
+            <a href="https://github.com/KrommydasDi"
+               target="_blank" rel="noopener" title="GitHub">
+              <img src="icons/github.ico" alt="GitHub">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="awards.html">Awards</a>
+      <a href="cv.html">CV</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <section id="selected-research">
+      <h2>Selected Research</h2>
+
+      <article id="active-flows">
+        <h3>Spatiotemporal Control of Compressible Active Turbulent Flows</h3>
+<div class="active-configuration-pair">
+<div class="research-float float-left fade-edge" style="--figure-width:185px;">
+<figure>
+            <div class="research-image-box"><img src="uniform_active_density_cropped.png"
+                 alt="Director field shaded by density"></div>
+            <figcaption>
+      <strong>Density and orientational order.</strong> Nematic director field under uniform activity, visualized by line-integral convolution and shaded by local density (lighter regions indicate higher density). <a class="research-reference" href="#pub-flows">[2]</a>
+    </figcaption>
+          </figure>
+</div>
+<div class="research-float float-right fade-edge" style="--figure-width:185px;">
+<figure>
+            <div class="research-image-box"><img src="uniform_active_vorticity.jpg"
+                 alt="Vorticity and flow streamlines"></div>
+            <figcaption>
+      <strong>Vortical flows.</strong> Velocity streamlines colored by local vorticity (red and blue denote opposite signs), for the same configuration as the density panel. <a class="research-reference" href="#pub-flows">[2]</a>
+    </figcaption>
+          </figure>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+        <p>Living matter is remarkably adept at directing the forces and flows it generates. During cell division, for example, molecular motors organize and remodel the cytoskeleton by exerting forces where and when they are needed. In active fluids, however, continuous energy injection can generate chaotic motion even in the absence of inertia. How can such inherently disordered flows be organized to transport material, confine motion or produce prescribed flow patterns, without imposing rigid boundaries?</p>
+
+
+
+<div class="research-float float-right fade-edge"
+     style="--figure-width:185px;">
+  <figure>
+    <div class="research-image-box">
+      <img src="analytical_vortex_chain.svg"
+           alt="Analytical solution of an interfacial vortex chain"
+           loading="lazy">
+    </div>
+    <figcaption>
+      <strong>Interfacial vortex chain.</strong> Analytical velocity streamlines and vorticity (color) for a chain of counter-rotating vortices localized at a high/low-activity interface. <a class="research-reference" href="#pub-flows">[2]</a>
+    </figcaption>
+  </figure>
+</div>
+<p><strong>Spatial and temporal modulation of activity</strong> offers a means of addressing this question. In compressible active fluids, gradients in motor activity can redistribute material through <em>active pressure</em>, while the resulting density variations feed back on the stresses, orientational order and collective flows <a class="research-reference" href="#pub-flows">[2]</a>. This coupling allows activity patterns to localize turbulence and, at sharp interfaces, organize it into <strong>one-dimensional chains of counter-rotating vortices</strong> <a class="research-reference" href="#pub-flows">[2]</a>. Experiments on light-responsive microtubule suspensions further reveal how the wavelength of an activity pattern influences material redistribution through the organization of vortical flows <a class="research-reference" href="#pub-spatial">[1]</a>. The broader aim is to understand how these coupled dynamics can be exploited to control active transport and self-organization in space and time.</p>
+      </article>
+
+      <article id="topological-defects">
+        <h3>Topological Defects, Collective Cell Migration, and Multiscale Order in Living Tissues</h3>
+<div class="research-float float-left fade-edge" style="--figure-width:185px;">
+<figure>
+            <div class="research-image-box"><img src="epithelial_panel_a.png"
+                 alt="Microscopy image of epithelial tissue" class="soft-edge"></div>
+            <figcaption>
+      <strong>Multiscale epithelial order.</strong> Fluorescence image of a Madin–Darby canine kidney (MDCK) epithelial monolayer. Cell shapes exhibit hexatic order at cellular scales and nematic order over larger groups of cells. <a class="research-reference" href="#pub-epithelia">[8]</a>
+    </figcaption>
+          </figure>
+</div>
+<div class="research-float float-right" style="--figure-width:213px;">
+<figure class="quadrupole-figure">
+            <div class="research-image-box"><img src="hexatic_defect_quadrupole.png"
+                 alt="Hexatic defect quadrupole"></div>
+            <figcaption>
+      <strong>Hexatic defect flows.</strong> Numerical flow field streamlines of a hexatic defect quadrupole over the order-parameter magnitude (color). <a class="research-reference" href="#pub-hexatic">[5]</a>
+    </figcaption>
+          </figure>
+</div>
+
+
+
+
+
+        <p>The collective organization of cells is essential to processes such as tissue morphogenesis, wound healing and epithelial remodeling. Yet tissues must combine mechanical integrity with the ability to rearrange their constituents. Liquid-crystal physics provides a useful language for understanding this duality: orientational order describes how cells organize collectively, while <strong>topological defects</strong> identify singularities in that organization. The motion and interactions of these defects are intimately coupled to the flows generated by distortions of the order parameter, even in passive liquid crystals <a class="research-reference" href="#pub-defects">[9]</a>.</p>
+
+        <p>In living tissues, activity introduces additional routes for rearrangement. In confluent epithelia, the unbinding of neutral configurations of hexatic disclinations generates collective flows and mediates coordinated exchanges of cellular neighbors <a class="research-reference" href="#pub-hexatic">[5]</a>. This microscopic connection between defect dynamics and <em>cell intercalation</em> makes it possible to describe aspects of tissue remodeling in terms of collective fields rather than individual cell trajectories.</p>
+
+        <p>A further complication is that tissue organization depends on the scale at which it is observed. Epithelia can exhibit <strong>sixfold (hexatic) orientational order</strong> at the cellular scale and <em>twofold (nematic) order</em> over larger groups of cells, with a crossover at the scale of roughly ten cells <a class="research-reference" href="#pub-epithelia">[8]</a>. The coexistence of these symmetries raises the question of how order at one scale influences the mechanical response and dynamics at another.</p>
+
+        <p>This research direction connects the statistical mechanics of active liquid crystals, including their quasi-long-ranged orientational order <a class="research-reference" href="#pub-qlro">[6]</a>, to the collective mechanics of tissues. Of particular interest is how activity and the available cellular rearrangements govern transitions between solid-like organization and collective migration <a class="research-reference" href="#pub-migration">[3]</a>, and whether the interplay of order across scales can provide tissues with the versatility needed to remodel without losing their structural integrity.</p>
+      </article>
+
+      <article id="morphogenesis">
+        <h3>Morphogenesis and Biological Pattern Formation</h3>
+<div class="morphogenesis-cells">
+<div class="research-float float-left fade-edge" style="--figure-width:225px;">
+<figure>
+            <div class="research-image-box"><img src="microridges_experiment.png"
+                 alt="Experimental zebrafish microridges" class="soft-edge"></div>
+            <figcaption>
+      <strong>Experiment: actin microridges.</strong> Actin ridge architecture on the apical surface of a zebrafish epithelial cell (A. Sagasti lab).
+    </figcaption>
+          </figure>
+</div>
+<div class="research-float float-right fade-edge" style="--figure-width:225px;">
+<figure>
+            <div class="research-image-box"><img src="microridges_theory.png"
+                 alt="Numerical simulation of microridges" class="soft-edge"></div>
+            <figcaption>
+      <strong>Theory: actin microridges.</strong> Numerically generated ridge pattern in a cell-shaped domain, illustrating boundary-induced organization of microridges.
+    </figcaption>
+          </figure>
+</div>
+</div>
+<div class="research-float float-right fade-edge" style="--figure-width:247px;">
+<figure class="wide-figure">
+            <div class="research-image-box"><img src="fingerprint_geometry.png"
+                 alt="Geometry of human dermatoglyphic ridges"
+                 loading="lazy" class="soft-edge"></div>
+            <figcaption>
+      <strong>Fingerprint geometry.</strong> Dermatoglyphic ridges on a curved fingertip, illustrating the geometry of the domain on which ridge patterns develop.
+    </figcaption>
+          </figure>
+</div>
+
+
+
+
+
+
+
+        <p>From the fingerprint-like networks of actin microridges on zebrafish epithelial cells to the dermatoglyphic ridges on human fingertips, living systems generate remarkably similar spatial architectures across very different length scales. These patterns raise a common physical question: how can a developing system <strong>reliably select a large-scale morphology while retaining variability in its microscopic details</strong>? Ridge spacing, alignment, curvature and topological defects provide a quantitative language with which to compare these architectures, independently of their microscopic constituents.</p>
+
+
+<p>In zebrafish microridges, the pattern is continuously remodeled through the fusion and fission of actin ridges. Describing the architecture as an <em>effectively smectic field</em> connects these events to the creation and annihilation of dislocations, providing a route to investigate how cytoskeletal forces reorganize the pattern. In fingerprints, ridge formation takes place on a growing, curved surface, where geometry and boundary conditions constrain the possible pattern classes. The aim is to develop minimal theories that separate the topological constraints on admissible configurations from the dynamics that select them, and ultimately to understand the relationship between ridge organization, biological function and recovery following injury.</p>
+      </article>
+
+      <article id="bacteria-phage">
+        <h3>Spatial Pattern Formation in Bacteria–Phage Systems</h3>
+<div class="bacteria-halos">
+<div class="research-float float-left fade-edge" style="--figure-width:177px;">
+<figure>
+            <div class="research-image-box"><img src="experimental_bacteria_halo_clean.png"
+                 alt="Experimental bacterial lawn with concentric halos"
+                 loading="lazy" class="soft-edge"></div>
+            <figcaption>
+      <strong>Experiment: bacteria–phage halos.</strong> Concentric halos formed by synthetic Bxb1 phage phCCK15 on a <em>Mycobacterium smegmatis</em> lawn (Ko et al., 2025).
+    </figcaption>
+          </figure>
+</div>
+<div class="research-float float-right fade-edge" style="--figure-width:185px;">
+<figure>
+            <div class="research-image-box"><img src="simulated_bacteria_halo.png"
+                 alt="Numerical simulation of concentric bacterial halos"
+                 loading="lazy" class="soft-edge"></div>
+            <figcaption>
+      <strong>Theory: bacteria–phage halos.</strong> Bacterial density from a minimal reaction–diffusion model, showing concentric bands generated by population oscillations behind an advancing infection front.
+    </figcaption>
+          </figure>
+</div>
+</div>
+<div class="research-float float-right" style="--figure-width:326px;">
+<figure class="wide-figure">
+            <div class="research-image-box"><img src="bacteria_phage_illustration.png"
+                 alt="Illustration of bacteriophages infecting bacteria"
+                 loading="lazy" class="soft-edge"></div>
+            <figcaption>
+      <strong>Infection in structured environments.</strong> Conceptual illustration of bacteriophage infection in a spatially heterogeneous biological environment.
+    </figcaption>
+          </figure>
+</div>
+
+
+
+
+
+
+
+        <p>Bacteria and the viruses that infect them, bacteriophages, coexist in spatially heterogeneous environments ranging from soils and aquatic ecosystems to the human gut. Infection is therefore not merely a local interaction between two populations: the spreading of hosts and viruses, the structure of their environment and the availability of resources can all shape its outcome. Understanding how these processes couple is important for explaining microbial persistence and the spatial organization of microbial communities.</p>
+
+
+<p>A simple manifestation of this interplay is the formation of concentric halos in infected bacterial lawns. Bacterial growth, phage-mediated depletion of hosts and amplification of the phage population constitute a <strong>nonlinear feedback</strong> that can generate temporal oscillations. In a spatially extended system, an advancing infection front can convert those oscillations into alternating bands of bacterial density. In minimal <em>reaction–diffusion models</em>, the characteristic band spacing can then be related to the speed of the front and the period of the local oscillations.</p>
+
+        <p>Controlled bacterial lawns provide a starting point for investigating the stability of these dynamical states and the mechanisms that select their spatial patterns. The broader direction is to understand how the same infection feedback operates in <strong>structured environments</strong>, where geometry, transport, spatial heterogeneity and the mechanical properties of the surrounding medium may influence infection, coexistence and persistence.</p>
+      </article>
+
+
+      <article id="active-interfaces">
+        <h3>Active Interfaces and Soft Materials</h3>
+<div class="research-float float-right" style="--figure-width:326px;">
+<figure class="wide-figure">
+            <div class="research-image-box"><img src="active_membrane_bud.png"
+                 alt="Illustration of a deformed microtubule membrane"
+                 loading="lazy"></div>
+            <figcaption>
+      <strong>Active membranes.</strong> Schematic of a filament membrane with an out-of-plane protrusion, illustrating the coupling between filament organization and membrane shape.
+    </figcaption>
+          </figure>
+</div>
+
+
+
+
+
+        <p>The shape and mechanical properties of living matter are not determined solely by passive elasticity and interfacial forces. Molecular motors continually generate stresses within cells and cytoskeletal assemblies, and these stresses can couple to the geometry and motion of interfaces. Reconstituted filament membranes, active droplets and microemulsions offer controlled settings in which to investigate how internally driven forces modify the mechanics of deformable materials.</p>
+
+        <p>In active microtubule membranes, a central question is how in-plane filament organization and density couple to <em>out-of-plane deformations</em>, and how <strong>motor-generated stresses</strong> modify shape fluctuations and mechanical stability. In multiphase active materials, related questions concern the interplay between orientational order, phase separation and interfacial mechanics. The aim is to develop continuum descriptions that connect the microscopic generation of active stresses to the emergent shapes, fluctuations and mechanical response of these materials, and to identify the conditions under which activity can be used to control interfacial organization.</p>
+      </article>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+
+      <p class="muted"><sup>†</sup> Equal contributions, <sup>*</sup> Alphabetic order</p>
+
+  <h3>Preprints</h3>
+
+  <ol class="pub-list">
+    <li id="pub-spatial">
+      Y.-C. Cheng, <strong>D. Krommydas</strong>,
+      S. Shin, P. Gulati, M. F. Hagan, A. Baskaran,
+      M. C. Marchetti, and Z. Dogic,
+      “Spatial Control of Compressible Active Fluids.”
+      <a href="https://arxiv.org/abs/2610.30092"
+         target="_blank" rel="noopener"><em>arXiv</em> (2026)</a>.
+    </li>
+    <li id="pub-flows">
+      <strong>D. Krommydas</strong>, P. Gulati, A. Baskaran, and M. C. Marchetti,
+      “Controlling Turbulent Flows in Compressible Active Liquid Crystals.”
+      <a href="https://arxiv.org/abs/2607.24927" target="_blank" rel="noopener"><em>arXiv</em> (2026)</a>.
+    </li>
+
+    <li id="pub-migration">
+      L. Puggioni, <strong>D. Krommydas</strong>, and L. Giomi,
+      “Collective migration and topological phase transitions in confluent epithelia.”
+      <a href="https://arxiv.org/abs/2502.09554" target="_blank" rel="noopener"><em>arXiv</em> (2025)</a>, under review.
+    </li>
+
+    <li>
+      <strong>D. Krommydas</strong>,
+      “Violations of the Null Energy Condition in QFT and their Implications.”
+      <a href="https://arxiv.org/abs/1806.00107" target="_blank" rel="noopener"><em>arXiv</em> (2018)</a>.
+    </li>
+  </ol>
+
+  <h3>Peer-Reviewed Publications</h3>
+
+  <ol class="pub-list" start="5">
+    <li id="pub-hexatic">
+      <strong>D. Krommydas</strong>, L. N. Carenza, and L. Giomi,
+      “Collective epithelial migration is mediated by the unbinding of hexatic defects.”
+      <a href="https://elifesciences.org/articles/105397" target="_blank" rel="noopener"><em>eLife</em> (2026)</a>.
+    </li>
+
+    <li id="pub-qlro">
+      L. N. Carenza, <sup>†</sup>J.-M. Armengol-Collado,
+      <sup>†</sup><strong>D. Krommydas</strong>, and L. Giomi,
+      “Quasi long-ranged order in two-dimensional active liquid crystals.”
+      <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.128304" target="_blank" rel="noopener"><em>Physical Review Letters</em> (2025)</a>.
+    </li>
+
+    <li>
+      <sup>*</sup><strong>D. Krommydas</strong> and <sup>*</sup>F. Scardigli,
+      “Exponential distance relation (aka Titius–Bode law) in extra solar planetary systems.”
+      <a href="https://academic.oup.com/mnras/article/538/4/2730/8071238" target="_blank" rel="noopener"><em>Monthly Notices of the Royal Astronomical Society</em> (2025)</a>.
+    </li>
+
+    <li id="pub-epithelia">
+      <sup>†</sup>J.-M. Armengol-Collado, <sup>†</sup>L. N. Carenza,
+      <sup>†</sup>J. Eckert, <sup>†</sup><strong>D. Krommydas</strong>, and L. Giomi,
+      “Epithelia are multiscale active liquid crystals.”
+      <a href="https://www.nature.com/articles/s41567-023-02179-0" target="_blank" rel="noopener"><em>Nature Physics</em> (2023)</a>.
+      Accompanied by a
+      <a href="https://www.nature.com/articles/s41567-023-02167-4" target="_blank" rel="noopener"><em>Nature News &amp; Views</em></a> article.
+    </li>
+
+    <li id="pub-defects">
+      <strong>D. Krommydas</strong>, L. N. Carenza, and L. Giomi,
+      “Hydrodynamic Enhancement of <em>p</em>-atic Defect Dynamics.”
+      <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.130.098101" target="_blank" rel="noopener"><em>Physical Review Letters</em> (2023)</a>.
+    </li>
+
+    <li>
+      E.-A. Kontou, B. Freivogel, and <strong>D. Krommydas</strong>,
+      “A singularity theorem for evaporating black holes.”
+      <a href="https://www.worldscientific.com/doi/10.1142/9789811269776_0064" target="_blank" rel="noopener"><em>The Sixteenth Marcel Grossmann Meeting</em> (2023)</a>.
+    </li>
+
+    <li>
+      <sup>*</sup>B. Freivogel, <sup>*</sup><strong>D. Krommydas</strong>,
+      and <sup>*</sup>E.-A. Kontou,
+      “The Return of the Singularities: Applications of the Smeared Null Energy Condition.”
+      <a href="https://scipost.org/10.21468/SciPostPhys.13.1.001" target="_blank" rel="noopener"><em>SciPost</em> (2022)</a>.
+    </li>
+
+    <li>
+      <sup>*</sup>B. Freivogel and <sup>*</sup><strong>D. Krommydas</strong>,
+      “The Smeared Null Energy Condition.”
+      <a href="https://link.springer.com/article/10.1007/JHEP12(2018)067" target="_blank" rel="noopener"><em>Journal of High Energy Physics</em> (2018)</a>.
+    </li>
+  </ol>
+    </section>
+
+    <section id="software">
+      <h2>Scientific software</h2>
+
+      <h3>
+        <a href="https://github.com/KrommydasDi/compressible-active-nematics-cuPSS"
+           target="_blank" rel="noopener">
+          Compressible Active Nematics with cuPSS
+        </a>
+      </h3>
+
+      <p>
+        CUDA-based simulations of compressible active nematics with uniform
+        or spatially patterned activity, implemented using the cuPSS
+        pseudospectral solver framework.
+      </p>
+
+      <p>
+        <a href="https://github.com/KrommydasDi/compressible-active-nematics-cuPSS"
+           target="_blank" rel="noopener">
+          View the repository on GitHub
+        </a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="footer"><div class="wrap">
+    © <span id="y"></span> Dimitrios Krommydas
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+  </footer>
+</body>
+</html>
