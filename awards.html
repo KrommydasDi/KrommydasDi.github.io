@@ -21,6 +21,47 @@
   <meta name="twitter:image" content="https://krommydasdi.github.io/Dimitris.jpeg">
 
   <link rel="stylesheet" href="style.css">
+
+<style id="consistent-page-layout">
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1rem; }
+
+  main.wrap > section:first-of-type {
+    padding-top: 31px;
+  }
+</style>
+
+<style id="aps-award-alignment">
+  .awards-list > li:first-child {
+    margin-top: 0;
+  }
+
+  .award-text--aps {
+    display: grid;
+    grid-template-columns: fit-content(85%) 75px;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .aps-badge {
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+  }
+
+  .aps-award-description {
+    grid-column: 1;
+    grid-row: 1;
+    text-align: left;
+  }
+
+  .awards-list li:has(.award-text--aps) .award-media {
+    justify-content: center;
+    align-items: center;
+  }
+</style>
 </head>
 
 <body>
@@ -73,14 +114,8 @@
 
         <!-- APS DSNP Postdoctoral Speaker Award -->
         <li>
-          <div class="award-text">
-            <a href="https://engage.aps.org/dsnp/honors/prizes-awards/postdoctoral-speaker"
-               target="_blank" rel="noopener">
-              DSNP Postdoctoral Speaker Award
-            </a>, APS Global Summit (2026)
-
-            <!-- Verified APS Credly Badge -->
-            <div style="margin-top: 10px;">
+          <div class="award-text award-text--aps">
+<div class="aps-badge">
               <a href="https://www.credly.com/badges/1d760376-f363-4b71-a07a-c3de4f4bd87b/public_url"
                  target="_blank"
                  rel="noopener"
@@ -96,7 +131,14 @@
 
               </a>
             </div>
-          </div>
+<div class="aps-award-description">
+            <a href="https://engage.aps.org/dsnp/honors/prizes-awards/postdoctoral-speaker"
+               target="_blank" rel="noopener">
+              DSNP Postdoctoral Speaker Award
+            </a>, APS Global Summit (2026)
+
+            </div>
+</div>
 
           <div class="award-media">
             <img src="DSNP-Logo.png"
