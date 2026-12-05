@@ -1,20 +1,454 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Publications — Dimitrios Krommydas</title>
-  <link rel="canonical" href="https://krommydasdi.github.io/research.html">
-  <meta http-equiv="refresh" content="0; url=research.html#publications">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Publications/Software — Dimitrios Krommydas</title>
+  <meta name="description" content="Scientific publications and research software by Dimitrios Krommydas.">
+
+  <link rel="canonical" href="https://krommydasdi.github.io/publications.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Publications/Software — Dimitrios Krommydas">
+  <meta property="og:description" content="Scientific publications and research software by Dimitrios Krommydas.">
+  <meta property="og:image" content="https://krommydasdi.github.io/Dimitris.jpeg">
+  <meta property="og:url" content="https://krommydasdi.github.io/publications.html">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Publications/Software — Dimitrios Krommydas">
+  <meta name="twitter:description" content="Scientific publications and research software by Dimitrios Krommydas.">
+  <meta name="twitter:image" content="https://krommydasdi.github.io/Dimitris.jpeg">
+
   <link rel="stylesheet" href="style.css">
+<style id="compact-spacing">
+
+    main section {
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    main h2 {
+        margin: 0 0 12px;
+    }
+
+    main h3 {
+        margin-top: 12px;
+        margin-bottom: 6px;
+    }
+
+    #selected-research article {
+        margin-bottom: 10px;
+    }
+
+    #selected-research article h3 {
+        margin: 6px 0;
+    }
+
+    .pub-list {
+        margin-top: 8px;
+        margin-bottom: 12px;
+    }
+
+    .pub-list li {
+        margin-bottom: 0.8em;
+    }
+
+    #software p {
+        margin-top: 6px;
+        margin-bottom: 6px;
+    }
+</style>
+
+<style id="research-topic-spacing">
+    #selected-research article {
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #222;
+    }
+
+    #selected-research article:last-child {
+        border-bottom: 0;
+        padding-bottom: 0;
+        margin-bottom: 0;
+    }
+
+    #selected-research article p {
+        margin: 8px 0;
+    }
+
+    #selected-research article ul {
+        margin-top: 4px;
+        margin-bottom: 8px;
+    }
+
+    #selected-research article li {
+        margin-bottom: 4px;
+    }
+</style>
+
+
+
+
+
+
+<style id="individual-research-floats">
+
+  #selected-research article {
+    display: flow-root;
+  }
+
+  #selected-research .research-float {
+    width: min(35%, var(--figure-width));
+    margin-top: 4px;
+    margin-bottom: 12px;
+  }
+
+  #selected-research .float-left {
+    float: left;
+    margin-right: 18px;
+  }
+
+  #selected-research .float-right {
+    float: right;
+    margin-left: 18px;
+  }
+
+  #selected-research .third-figure {
+    clear: left;
+  }
+
+  #selected-research .research-float figure {
+    margin: 0;
+    width: 100%;
+  }
+
+  #selected-research .research-image-box {
+    height: 185px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #selected-research .research-image-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 185px;
+    object-fit: contain;
+    border-radius: 0;
+  }
+
+  #selected-research figcaption {
+    font-size: 0.75rem;
+    line-height: 1.35;
+    color: #aaa;
+    text-align: center;
+    margin: 5px 0 0;
+  }
+
+  /* Fade all four edges into the black background. */
+
+  #selected-research .fade-edge img {
+    -webkit-mask-image:
+      linear-gradient(to right,
+        transparent, black 9%, black 91%, transparent),
+      linear-gradient(to bottom,
+        transparent, black 9%, black 91%, transparent);
+
+    -webkit-mask-composite: source-in;
+
+    mask-image:
+      linear-gradient(to right,
+        transparent, black 9%, black 91%, transparent),
+      linear-gradient(to bottom,
+        transparent, black 9%, black 91%, transparent);
+
+    mask-composite: intersect;
+  }
+
+  @media (max-width: 650px) {
+    #selected-research .research-float {
+      float: none;
+      width: min(100%, var(--figure-width));
+      margin: 12px auto;
+    }
+  }
+
+</style>
+
+<style id="morphogenesis-layout">
+
+  #morphogenesis .morphogenesis-cells {
+    float: left;
+    width: min(35%, 230px);
+    margin: 4px 18px 12px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #morphogenesis .morphogenesis-cells .research-float {
+    float: none;
+    clear: none;
+    width: min(100%, var(--figure-width));
+    margin: 0;
+  }
+
+  @media (max-width: 650px) {
+    #morphogenesis .morphogenesis-cells {
+      float: none;
+      width: 100%;
+      margin: 12px auto;
+    }
+  }
+
+</style>
+<style id="bacteria-halo-layout">
+
+  #bacteria-phage .bacteria-halos {
+    float: left;
+    width: min(35%, 230px);
+    margin: 4px 18px 12px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  #bacteria-phage .bacteria-halos .research-float {
+    float: none;
+    clear: none;
+    width: min(100%, var(--figure-width));
+    margin: 0;
+  }
+
+  @media (max-width: 650px) {
+    #bacteria-phage .bacteria-halos {
+      float: none;
+      width: 100%;
+      margin: 12px auto;
+    }
+  }
+
+</style>
+
+<style id="active-configuration-layout">
+
+  #active-flows .active-configuration-pair {
+    float: left;
+    width: min(48%, 410px);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 12px;
+    margin: 4px 18px 12px 0;
+  }
+
+  #active-flows .active-configuration-pair .research-float {
+    float: none;
+    clear: none;
+    width: 100%;
+    margin: 0;
+  }
+
+  @media (max-width: 650px) {
+    #active-flows .active-configuration-pair {
+      float: none;
+      width: 100%;
+      margin: 12px auto;
+    }
+  }
+
+</style>
+
+<style id="research-navigation-fix">
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #000;
+  }
+
+  main {
+    isolation: isolate;
+  }
+</style>
+<style id="research-reference-navigation">
+  #publications li[id] { scroll-margin-top: 85px; }
+</style>
 </head>
+
 <body>
+  <header>
+    <div class="wrap">
+      <div class="header-flex">
+        <div>
+          <h1>Publications/Software</h1>
+          <p class="subtitle">Dimitrios Krommydas</p>
+        </div>
+        <div class="header-right">
+          <div class="header-photo">
+            <img src="Dimitris.jpeg" alt="Dimitrios Krommydas">
+          </div>
+          <div class="profile-links">
+            <a href="https://scholar.google.com/citations?hl=en&amp;user=ZZch5xQAAAAJ"
+               target="_blank" rel="noopener" title="Google Scholar">
+              <img src="icons/google-scholar.ico" alt="Google Scholar">
+            </a>
+            <a href="https://www.researchgate.net/profile/Dimitrios-Krommydas-2"
+               target="_blank" rel="noopener" title="ResearchGate">
+              <img src="icons/researchgate.ico" alt="ResearchGate">
+            </a>
+            <a href="https://marchetti.physics.ucsb.edu/"
+               target="_blank" rel="noopener" title="Marchetti Group, UCSB"
+               class="ucsb-link">UCSB</a>
+            <a href="https://github.com/KrommydasDi"
+               target="_blank" rel="noopener" title="GitHub">
+              <img src="icons/github.ico" alt="GitHub">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+    <a href="publications.html">Publications/Software</a>
+      <a href="awards.html">Awards</a>
+      <a href="cv.html">CV</a>
+    </div>
+  </nav>
+
   <main class="wrap">
-    <section>
-      <h1>Publications</h1>
-      <p>This content has moved to the Research page.</p>
-      <p><a href="research.html#publications">Continue to Publications</a></p>
+
+<section id="publications">
+      <h2>Publications</h2>
+
+      <p class="muted"><sup>†</sup> Equal contributions, <sup>*</sup> Alphabetic order</p>
+
+  <h3>Preprints</h3>
+
+  <ol class="pub-list">
+    <li id="pub-spatial">
+      Y.-C. Cheng, <strong>D. Krommydas</strong>,
+      S. Shin, P. Gulati, M. F. Hagan, A. Baskaran,
+      M. C. Marchetti, and Z. Dogic,
+      “Spatial Control of Compressible Active Fluids.”
+      <a href="https://arxiv.org/abs/2610.30092"
+         target="_blank" rel="noopener"><em>arXiv</em> (2026)</a>.
+    </li>
+    <li id="pub-flows">
+      <strong>D. Krommydas</strong>, P. Gulati, A. Baskaran, and M. C. Marchetti,
+      “Controlling Turbulent Flows in Compressible Active Liquid Crystals.”
+      <a href="https://arxiv.org/abs/2607.24927" target="_blank" rel="noopener"><em>arXiv</em> (2026)</a>.
+    </li>
+
+    <li id="pub-migration">
+      L. Puggioni, <strong>D. Krommydas</strong>, and L. Giomi,
+      “Collective migration and topological phase transitions in confluent epithelia.”
+      <a href="https://arxiv.org/abs/2502.09554" target="_blank" rel="noopener"><em>arXiv</em> (2025)</a>, under review.
+    </li>
+
+    <li>
+      <strong>D. Krommydas</strong>,
+      “Violations of the Null Energy Condition in QFT and their Implications.”
+      <a href="https://arxiv.org/abs/1806.00107" target="_blank" rel="noopener"><em>arXiv</em> (2018)</a>.
+    </li>
+  </ol>
+
+  <h3>Peer-Reviewed Publications</h3>
+
+  <ol class="pub-list" start="5">
+    <li id="pub-hexatic">
+      <strong>D. Krommydas</strong>, L. N. Carenza, and L. Giomi,
+      “Collective epithelial migration is mediated by the unbinding of hexatic defects.”
+      <a href="https://elifesciences.org/articles/105397" target="_blank" rel="noopener"><em>eLife</em> (2026)</a>.
+    </li>
+
+    <li id="pub-qlro">
+      L. N. Carenza, <sup>†</sup>J.-M. Armengol-Collado,
+      <sup>†</sup><strong>D. Krommydas</strong>, and L. Giomi,
+      “Quasi long-ranged order in two-dimensional active liquid crystals.”
+      <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.128304" target="_blank" rel="noopener"><em>Physical Review Letters</em> (2025)</a>.
+    </li>
+
+    <li>
+      <sup>*</sup><strong>D. Krommydas</strong> and <sup>*</sup>F. Scardigli,
+      “Exponential distance relation (aka Titius–Bode law) in extra solar planetary systems.”
+      <a href="https://academic.oup.com/mnras/article/538/4/2730/8071238" target="_blank" rel="noopener"><em>Monthly Notices of the Royal Astronomical Society</em> (2025)</a>.
+    </li>
+
+    <li id="pub-epithelia">
+      <sup>†</sup>J.-M. Armengol-Collado, <sup>†</sup>L. N. Carenza,
+      <sup>†</sup>J. Eckert, <sup>†</sup><strong>D. Krommydas</strong>, and L. Giomi,
+      “Epithelia are multiscale active liquid crystals.”
+      <a href="https://www.nature.com/articles/s41567-023-02179-0" target="_blank" rel="noopener"><em>Nature Physics</em> (2023)</a>.
+      Accompanied by a
+      <a href="https://www.nature.com/articles/s41567-023-02167-4" target="_blank" rel="noopener"><em>Nature News &amp; Views</em></a> article.
+    </li>
+
+    <li id="pub-defects">
+      <strong>D. Krommydas</strong>, L. N. Carenza, and L. Giomi,
+      “Hydrodynamic Enhancement of <em>p</em>-atic Defect Dynamics.”
+      <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.130.098101" target="_blank" rel="noopener"><em>Physical Review Letters</em> (2023)</a>.
+    </li>
+
+    <li id="pub-evaporating">
+      E.-A. Kontou, B. Freivogel, and <strong>D. Krommydas</strong>,
+      “A singularity theorem for evaporating black holes.”
+      <a href="https://www.worldscientific.com/doi/10.1142/9789811269776_0064" target="_blank" rel="noopener"><em>The Sixteenth Marcel Grossmann Meeting</em> (2023)</a>.
+    </li>
+
+    <li id="pub-return">
+      <sup>*</sup>B. Freivogel, <sup>*</sup><strong>D. Krommydas</strong>,
+      and <sup>*</sup>E.-A. Kontou,
+      “The Return of the Singularities: Applications of the Smeared Null Energy Condition.”
+      <a href="https://scipost.org/10.21468/SciPostPhys.13.1.001" target="_blank" rel="noopener"><em>SciPost</em> (2022)</a>.
+    </li>
+
+    <li id="pub-snec">
+      <sup>*</sup>B. Freivogel and <sup>*</sup><strong>D. Krommydas</strong>,
+      “The Smeared Null Energy Condition.”
+      <a href="https://link.springer.com/article/10.1007/JHEP12(2018)067" target="_blank" rel="noopener"><em>Journal of High Energy Physics</em> (2018)</a>.
+    </li>
+  </ol>
     </section>
+
+<section id="software">
+      <h2>Scientific software</h2>
+
+      <h3>
+        <a href="https://github.com/KrommydasDi/compressible-active-nematics-cuPSS"
+           target="_blank" rel="noopener">
+          Compressible Active Nematics with cuPSS
+        </a>
+      </h3>
+
+      <p>
+        CUDA-based simulations of compressible active nematics with uniform
+        or spatially patterned activity, implemented using the cuPSS
+        pseudospectral solver framework.
+      </p>
+
+      <p>
+        <a href="https://github.com/KrommydasDi/compressible-active-nematics-cuPSS"
+           target="_blank" rel="noopener">
+          View the repository on GitHub
+        </a>
+      </p>
+    </section>
+
   </main>
+
+  <footer class="footer"><div class="wrap">
+    © <span id="y"></span> Dimitrios Krommydas
+  </div>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+  </footer>
 </body>
 </html>
